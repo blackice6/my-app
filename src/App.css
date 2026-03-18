@@ -1,0 +1,120 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #2e6360;
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.Firstcomponent{
+  background-color: rgb(16, 51, 165);
+}
+
+.Secondcomponent{
+  background-color: blueviolet;
+}
+
+.Contactus{
+  font-weight: 700;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-style: italic;
+  background-color: aquamarine;
+  text-decoration: wavy;
+  text-align: left;
+  h3{
+    text-align: center;
+    font-size: xx-large;
+    text-decoration: underline;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-inline-start: 0cqh;
+    text-shadow: #0b7570;
+  }
+
+  p{
+    text-size-adjust: inherit;
+    letter-spacing: 20 px;
+  }
+}
+
+.Helpus{
+  background-color: aqua;
+  text-align: right;
+
+  h3{
+    text-align: center;
+    text-decoration: double;
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(19, 1, 1);
+    font-size: 150px;
+  }
+}
+
+.Thirdcomponent{
+  background-color: #61dafb;
+  color: aliceblue;
+  padding: 25px;
+}
+
+.Forthcomponent{
+  background-color: violet;
+}
+
+.Notfound{
+  font-size: 50px;
+  color: red;
+  font-weight: 900;
+}
+
+nav{
+  background-color: #0a637c;
+  padding: 20px;
+  
+}
+
+.navlinks{
+  margin: 10px;
+  color: azure;
+  text-decoration: none;
+  font-size: 25px;
+  background-color: rgb(31, 223, 159);
+  padding: 8px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.navlinks:hover{
+  background-color: bisque;
+  color: black;
+}
